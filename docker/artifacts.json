@@ -1,0 +1,111 @@
+[
+  {
+    "name": "zeta.tar.gz",
+    "image": "Zeta",
+    "urls": [
+      "https://repo.huaweicloud.com/apache/seatunnel/3.0.0/apache-seatunnel-3.0.0-bin.tar.gz",
+      "https://archive.apache.org/dist/seatunnel/3.0.0/apache-seatunnel-3.0.0-bin.tar.gz"
+    ],
+    "bytes": 472156508,
+    "digest": "42c3e0d2415e054cc1ab3df1de5bff4cb1d0469c3aa5a40ca76c293cefef9c85"
+  },
+  {
+    "name": "jre.tgz",
+    "image": "Zeta",
+    "urls": [
+      "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-linux_x64.tar.gz"
+    ],
+    "bytes": 46557918,
+    "digest": "1e4637d81dabcca728cf8a2dd94bd081eb232fe941b4773ddddea2893fbd163a"
+  },
+  {
+    "name": "postgresql.jar",
+    "image": "Zeta",
+    "urls": [
+      "https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.7/postgresql-42.7.7.jar"
+    ],
+    "bytes": 1098916,
+    "digest": "157963d60ae66d607e09466e8c0cdf8087e9cb20d0159899ffca96bca2528460"
+  },
+  {
+    "name": "connector-file-local.jar",
+    "image": "Zeta",
+    "urls": [
+      "https://repo.maven.apache.org/maven2/org/apache/seatunnel/connector-file-local/3.0.0/connector-file-local-3.0.0.jar"
+    ],
+    "bytes": 63715103,
+    "digest": "f77a2f7aa7f54d75ada8ce04cdab99444c79efb07761bad8540a6cd63072e885"
+  },
+  {
+    "name": "connector-jdbc.jar",
+    "image": "Zeta",
+    "urls": [
+      "https://repo.maven.apache.org/maven2/org/apache/seatunnel/connector-jdbc/3.0.0/connector-jdbc-3.0.0.jar"
+    ],
+    "bytes": 12266577,
+    "digest": "e60700f09f0ffbdf18ec9744674c87d60a4a5180ad4b5288ae244917771f0f2d"
+  },
+  {
+    "name": "redis-server.deb",
+    "image": "Redis",
+    "urls": [
+      "https://repo.huaweicloud.com/debian/pool/main/r/redis/redis-server_7.0.15-1~deb12u7_amd64.deb"
+    ],
+    "bytes": 73392,
+    "digest": "1f43e46f153d1653586e72871dd3e2ea08acba5c3d2b38b02f90d63d16352cac"
+  },
+  {
+    "name": "redis-tools.deb",
+    "image": "Redis",
+    "urls": [
+      "https://repo.huaweicloud.com/debian/pool/main/r/redis/redis-tools_7.0.15-1~deb12u7_amd64.deb"
+    ],
+    "bytes": 991888,
+    "digest": "3c8cd27847c6a06b6f6c29e7415a9057462a89661e3a8e2eb8dd5b2d7830bb40"
+  },
+  {
+    "name": "libjemalloc2.deb",
+    "image": "Redis",
+    "urls": [
+      "https://repo.huaweicloud.com/debian/pool/main/j/jemalloc/libjemalloc2_5.3.0-3_amd64.deb"
+    ],
+    "bytes": 274324,
+    "digest": "e7d64919e620e8ea46960104efe1e9c977d751e5b610a5d89b0b51aeae9530d7"
+  },
+  {
+    "name": "liblzf1.deb",
+    "image": "Redis",
+    "urls": [
+      "https://repo.huaweicloud.com/debian/pool/main/libl/liblzf/liblzf1_3.6-3_amd64.deb"
+    ],
+    "bytes": 10192,
+    "digest": "9854b0866201b63e04f1e446f45f01ef4a6f72c61f2250b75f944f6046cc7e8c"
+  },
+  {
+    "name": "libatomic1.deb",
+    "image": "Redis",
+    "urls": [
+      "https://repo.huaweicloud.com/debian/pool/main/g/gcc-14/libatomic1_14.2.0-19_amd64.deb"
+    ],
+    "bytes": 9308,
+    "digest": "212b399aae2f7299203d261a57e49372e09565a9a5ea971905f94a3960366c05"
+  },
+  {
+    "name": "vault.zip",
+    "image": "Vault",
+    "urls": [
+      "https://releases.hashicorp.com/vault/1.18.5/vault_1.18.5_linux_amd64.zip"
+    ],
+    "bytes": 161450092,
+    "digest": "dfd8619affbc6449a2f8b23a04f1e8632a00e9b8010b49f7f5daf253d181129d"
+  },
+  {
+    "name": "pg.tgz",
+    "image": "PG",
+    "urls": [
+      "https://registry.npmjs.org/@embedded-postgres/linux-x64/-/linux-x64-16.16.0-beta.19.tgz"
+    ],
+    "bytes": 23221651,
+    "digest": "33382bdef1076290dd1213b7b66711c9dddb7ccaba5ed78eead0a967e9dd43d1"
+  }
+]

@@ -1,0 +1,13 @@
+services:
+  sample-mysql:
+    image: mysql:8.0.45
+    ports: ["127.0.0.1:13306:3306"]
+    environment:
+      MYSQL_ROOT_PASSWORD: ${SAMPLE_ADMIN}
+      MYSQL_USER: etl_read
+      MYSQL_PASSWORD: ${SAMPLE_READER}
+    volumes:
+      - ./docker/sample.sql:/docker-entrypoint-initdb.d/10-sample.sql:ro
+      - sampledata:/var/lib/mysql
+volumes:
+  sampledata:

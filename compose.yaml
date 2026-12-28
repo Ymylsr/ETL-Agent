@@ -1,0 +1,37 @@
+name: etl-agent
+services:
+  zeta:
+    image: etl-local/zeta:3.0.0
+    ports: ["127.0.0.1:18080:8080"]
+    volumes: ["./data:/data/input:ro"]
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: ${PG_ADMIN}
+      CONTROL_PASSWORD: ${CONTROL_PASSWORD}
+      TARGET_PASSWORD: ${TARGET_PASSWORD}
+    ports: ["127.0.0.1:15432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/init.sh:/docker-entrypoint-initdb.d/10-init.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres -d etl_control"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server","--requirepass","${REDIS_PASSWORD}","--appendonly","yes"]
+    ports: ["127.0.0.1:16379:6379"]
+    volumes: ["redisdata:/data"]
+  vault:
+    image: hashicorp/vault:1.18
+    cap_add: [IPC_LOCK]
+    environment:
+      VAULT_DEV_ROOT_TOKEN_ID: ${VAULT_BOOT}
+      VAULT_DEV_LISTEN_ADDRESS: 0.0.0.0:8200
+    ports: ["127.0.0.1:18200:8200"]
+volumes:
+  pgdata:
+  redisdata:
+

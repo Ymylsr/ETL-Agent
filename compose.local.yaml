@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: etl-local/pg:16
+    healthcheck:
+      test: ["CMD","python","-c","import socket; socket.create_connection(('localhost',5432),2)"]
+  redis:
+    image: etl-local/redis:7
+  vault:
+    image: etl-local/vault:1.18
+    command: ["vault","server","-dev","-dev-no-store-token"]

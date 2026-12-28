@@ -1,0 +1,31 @@
+{
+  "code": "A",
+  "rid": "7b0bd3c7e431c7799c8f9617",
+  "job": "397090852482015658",
+  "state": "succeeded",
+  "metrics": {
+    "bad": 200,
+    "sha": "6d3bc8e1161a371e77ce6ffd2db0e9652596f4b5a1209efbfe3fe0c8bf69deb0",
+    "good": 9800,
+    "read": 10000,
+    "rows": 10000,
+    "bytes": 368794,
+    "engine": "FINISHED",
+    "errors": {
+      "E_LATENCY": 200
+    },
+    "reject": 0.02,
+    "seconds": 7.19,
+    "sourceRows": 10000,
+    "throughput": 1391,
+    "amplification": 1.0
+  },
+  "before": {
+    "n": 800,
+    "checksum": "0254fa6fcdc93c72b7bab981b0a94d68"
+  },
+  "after": {
+    "n": 9800,
+    "checksum": "d412b727434484d6ead59b72195ec8d8"
+  }
+}

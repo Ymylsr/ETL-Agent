@@ -1,0 +1,11 @@
+**
+!lib/
+!lib/pg.tgz
+!lib/zeta.tar.gz
+!lib/jre.tgz
+!lib/connector-jdbc.jar
+!lib/connector-file-local.jar
+!lib/postgresql.jar
+!lib/*.deb
+!lib/vault.zip
+!runpg.sh

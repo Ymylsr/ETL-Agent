@@ -1,0 +1,15 @@
+.env
+.idea/
+.venv/
+logs/
+storage/
+docker/lib/
+**/__pycache__/
+*.pyc
+*.log
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+*.local
+*.zip
